@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Sai Sanjivani",
+  "description": "Instant medicine details, composition, manufacturers, and alternatives powered by AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
